@@ -1,12 +1,34 @@
 package looping;
 
+import java.util.Scanner;
+
 public class NestedFor {
     public static void main(String[] args) {
-        for(int i=0;i<0;i++){
-            for(int j=0;j<0;j++){
+        int size;
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the size:");
+        size = sc.nextInt();
+        // Upper triangle
+        for (int i=0; i<size; i++) {
+            for (int j = 0; j < 5 - i - 1; j++) {
+                System.out.print(" ");
+            }
+            for (int k = 0; k < 2 * i + 1; k++) {
                 System.out.print("*");
             }
             System.out.println();
         }
+            // Lower triangle
+            for (int i=size-2; i>=0; i--) {
+                for (int j=0; j<5-i-1; j++) {
+                    System.out.print(" ");
+                }
+                for (int k=0; k<2*i+1; k++) {
+                    System.out.print("*");
+                }
+                System.out.println();
+            }
+
+        }
     }
-}
+
